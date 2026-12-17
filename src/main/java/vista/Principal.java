@@ -5,6 +5,10 @@ import modelo.Fraccion;
 public class Principal {
 
     public static void main(String[] args) {
+        
+        System.out.println("Titulo");
+        
+        
         Fraccion f1 = new Fraccion();
         f1.numerador = 3;
         f1.denominador = 5;
