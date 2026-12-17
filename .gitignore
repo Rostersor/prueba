@@ -1,0 +1,55 @@
+# Archivos y carpetas propios de Apache NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Archivos compilados de Java
+*.class
+
+# Archivos de registro (Logs)
+*.log
+
+# BlueJ
+*.ctxt
+
+# Archivos de herramientas Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Archivos empaquetados
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Registros de errores de la máquina virtual (JVM)
+hs_err_pid*
+replay_pid*
+
+# Archivos de compilación de Maven (si usas Maven en NetBeans)
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Archivos de compilación de Gradle (si usas Gradle en NetBeans)
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
